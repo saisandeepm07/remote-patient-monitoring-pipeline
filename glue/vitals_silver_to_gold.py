@@ -28,8 +28,7 @@ BUCKET = "sandeep-healthcare-platform"
 SILVER_VITALS = f"s3://{BUCKET}/silver/vitals/"
 SILVER_METRICS = f"s3://{BUCKET}/silver/dq_metrics/vitals/"
 GOLD = f"s3://{BUCKET}/gold"
-HIGH_HR = 140          # heart-rate threshold used for the "high reading" count
-
+HIGH_HR = 100          # heart-rate threshold used for the "high reading" count
 
 # ---------- 1. READ silver + remove cross-batch duplicates ----------
 silver = spark.read.parquet(SILVER_VITALS)
