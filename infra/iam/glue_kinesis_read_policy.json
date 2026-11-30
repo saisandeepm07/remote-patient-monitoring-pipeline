@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadVitalsStream",
+      "Effect": "Allow",
+      "Action": [
+        "kinesis:DescribeStream",
+        "kinesis:DescribeStreamSummary",
+        "kinesis:GetRecords",
+        "kinesis:GetShardIterator",
+        "kinesis:ListShards",
+        "kinesis:SubscribeToShard"
+      ],
+      "Resource": "arn:aws:kinesis:us-east-2:<ACCOUNT_ID>:stream/healthcare-vitals"
+    },
+    {
+      "Sid": "ListStreams",
+      "Effect": "Allow",
+      "Action": "kinesis:ListStreams",
+      "Resource": "*"
+    }
+  ]
+}
